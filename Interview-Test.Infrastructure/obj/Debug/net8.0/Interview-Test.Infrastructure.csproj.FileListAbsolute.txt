@@ -1,0 +1,29 @@
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.deps.json
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.runtimeconfig.json
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.pdb
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.AssemblyReference.cache
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfoInputs.cache
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfo.cs
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.CoreCompileInputs.cache
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.sourcelink.json
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\refint\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.pdb
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.genruntimeconfig.cache
+E:\EXIM Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\ref\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.deps.json
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.runtimeconfig.json
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.pdb
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.AssemblyReference.cache
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfoInputs.cache
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfo.cs
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.CoreCompileInputs.cache
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\refint\Interview-Test.Infrastructure.dll
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.pdb
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.genruntimeconfig.cache
+E:\EXIM Test\Project Test\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\ref\Interview-Test.Infrastructure.dll
